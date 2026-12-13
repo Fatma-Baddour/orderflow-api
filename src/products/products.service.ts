@@ -40,9 +40,9 @@ export class ProductsService {
       ...(query.search
         ? {
             OR: [
-              { name: { contains: query.search.trim() } },
-              { description: { contains: query.search.trim() } },
-              { sku: { contains: query.search.trim().toUpperCase() } },
+              { name: { contains: query.search.trim(), mode: 'insensitive' } },
+              { description: { contains: query.search.trim(), mode: 'insensitive' } },
+              { sku: { contains: query.search.trim().toUpperCase(), mode: 'insensitive' } },
             ],
           }
         : {}),
