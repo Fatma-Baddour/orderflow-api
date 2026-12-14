@@ -6,7 +6,7 @@
   ],
   "functions": {
     "api/index.ts": {
-      "includeFiles": "{dist,node_modules/.prisma}/**"
+      "includeFiles": "{dist,node_modules/.prisma,node_modules/swagger-ui-dist}/**"
     }
   }
 }
